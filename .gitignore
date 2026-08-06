@@ -1,0 +1,56 @@
+# =========================================================
+# ADSA Updates cloud repository exclusions
+# =========================================================
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Supabase/local credentials must never enter Git
+server/.env.supabase.local
+.env.supabase.local
+
+# Local runtime data and private history
+server/data/
+server/uploads/
+server/logs/
+server/cache/
+backups/
+
+# Local-only apps, utilities, and documentation
+/ADSA-TV-PLAYER/
+/android-admin-app/
+/scripts/
+/documentation/
+
+# Generated Admin build; Render rebuilds it from admin-src
+server/public/admin/
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+.gradle/
+.idea/
+.vscode/
+**/build/
+dist/
+coverage/
+
+# Android/signing secrets
+*.jks
+*.keystore
+local.properties
+
+# OS/editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Detailed migration reports
+server/logs/*-report.json
+server/logs/supabase-migration-*.json
